@@ -1,0 +1,20 @@
+{
+  "name": "mercantile",
+  "package": "mercantile",
+  "version": "1.0.0",
+  "title": "مكتبة mercantile — مكتبة mercantile للغة APL للغة APL",
+  "description": "مكتبة mercantile للغة APL. كلمات عربية للغة APL تلف حزمة mercantile.",
+  "entry": "mercantile_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mercantile"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mercantile"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mercantile"
+}
