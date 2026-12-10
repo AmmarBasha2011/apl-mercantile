@@ -3,7 +3,7 @@
  "package": "mercantile",
  "version": "1.0.0",
  "title": "مكتبة mercantile للغة APL",
- "description": "مكتبة mercantile للغة APL. كلمات عربية للغة APL تلف حزمة mercantile.",
+ "description": "حسابات بلاطات الخرائط XYZ بأسماء عربية: الحدود والبلاطات الأم.",
  "entry": "mercantile_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
